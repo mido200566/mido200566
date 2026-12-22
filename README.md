@@ -1,6 +1,6 @@
 # Security projects
 
-Junior, aiming for SOC L1 and AI evaluation roles. These projects were built with AI assistance; results say what was measured and what was not.
+Junior, aiming for SOC L1 and AI evaluation roles. Results say what was measured and what was not.
 
 **SOC and detection**
 - [security-platform](https://github.com/mido200566/security-platform): local security analysis toolkit
